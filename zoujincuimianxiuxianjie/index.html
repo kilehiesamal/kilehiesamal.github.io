@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>催眠修仙界_宗主总攻叙事_修仙世界观设定</title>
+<meta name="description" content="催眠修仙界官方站，聚焦总攻叙事的修仙世界观设定：九重寝殿、宗门阶梯与修炼体系全解析，呈现可沉浸的催眠修仙界故事脉络。">
+<meta name="keywords" content="催眠修仙界,总攻,修仙世界观,催眠修仙">
+<link rel="canonical" href="https://www.cuimianxiuxianjie.example/">
+<meta property="og:title" content="催眠修仙界_宗主总攻叙事_修仙世界观设定">
+<meta property="og:description" content="聚焦总攻叙事的修仙世界观设定，九重寝殿、宗门阶梯与修炼体系全解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#161a2b;
+  --ink-2:#2b3252;
+  --muted:#5d6684;
+  --line:#dfe3f0;
+  --bg:#f5f6fb;
+  --card:#ffffff;
+  --brand:#5a3fd6;
+  --brand-dark:#41299f;
+  --brand-soft:#ede8ff;
+  --accent:#e08a2e;
+  --accent-soft:#fff2e0;
+  --teal:#1f8a80;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,26,43,.08);
+  --shadow-sm:0 4px 14px rgba(22,26,43,.06);
+}
+*{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.3;letter-spacing:.3px;}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .6rem;}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin:0 0 .4rem;}
+p{margin:0 0 1rem;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand-soft);color:var(--brand-dark);}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* 顶部通知条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#fff;font-size:.86rem;padding:.5rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;align-items:center;}
+.topbar strong{letter-spacing:1px;}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.05rem,2.4vw,1.32rem);
+  font-weight:800;color:var(--brand-dark);letter-spacing:2px;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 25%,#8f79ff,var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(90,63,214,.35);
+}
+.logo span.small{font-size:.72rem;color:var(--muted);font-weight:500;letter-spacing:.5px;}
+
+.nav-toggle{
+  display:none;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid #d7ccff;border-radius:10px;padding:.45rem .7rem;
+  font-size:.9rem;cursor:pointer;
+}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;transition:.2s;
+}
+nav.main a:hover,nav.main a.active{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+
+.search-box{display:flex;gap:.4rem;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;
+  font-size:.9rem;width:11rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.search-box button{
+  border:none;border-radius:10px;background:var(--brand);color:#fff;
+  padding:.45rem .85rem;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(90,63,214,.22),transparent 70%),
+    radial-gradient(700px 380px at 8% 110%,rgba(224,138,46,.18),transparent 70%),
+    linear-gradient(180deg,#ffffff,#f2f3fb);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:clamp(2rem,5vw,3.6rem) 0;
+}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#9a5c11;
+  font-size:.8rem;letter-spacing:1px;padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{margin:0 0 .8rem;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:1.03rem;color:var(--muted);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:11px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(90,63,214,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#cfc4ff;}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;}
+
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.3rem;border-top:1px dashed var(--line);}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.83rem;color:var(--muted);}
+
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #e6e8f5;background:#fff;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-caption{padding:.8rem 1rem;font-size:.85rem;color:var(--muted);background:#fff;border-top:1px solid var(--line);}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head .kicker{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;}
+.section-head p{color:var(--muted);margin-bottom:0;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow-sm);transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d6ccff;}
+.card .tag{
+  display:inline-block;font-size:.74rem;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.18rem .55rem;border-radius:999px;margin-bottom:.6rem;
+}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0;}
+.card h3{color:var(--ink);}
+
+/* 图片横幅 */
+.banner{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:20px;overflow:hidden;
+  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm);margin-bottom:1.8rem;
+}
+.banner img{width:100%;height:100%;object-fit:cover;min-height:220px;}
+.banner-text{padding:clamp(1.2rem,3vw,2.2rem);display:flex;flex-direction:column;justify-content:center;}
+.banner-text p{color:var(--muted);margin-bottom:0;}
+
+/* 列表条目 */
+.entry-list{display:grid;gap:1rem;}
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow-sm);
+}
+.entry-head{display:flex;flex-wrap:wrap;gap:.6rem;align-items:baseline;justify-content:space-between;}
+.entry h3{margin:0;}
+.entry .meta{font-size:.82rem;color:var(--muted);}
+.entry p{color:var(--muted);font-size:.95rem;margin:.5rem 0 0;}
+.entry .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem;}
+.pill{
+  border:1px solid var(--line);background:#fbfbff;color:var(--ink-2);
+  font-size:.83rem;padding:.35rem .75rem;border-radius:999px;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.pill:hover{border-color:#c9bcff;background:var(--brand-soft);color:var(--brand-dark);}
+.pill.liked{background:#ffecec;border-color:#ffc4c4;color:#b3261e;}
+.pill.saved{background:var(--accent-soft);border-color:#f4cfa1;color:#9a5c11;}
+.pill.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* 筛选栏 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.filters .pill{font-size:.86rem;padding:.4rem .95rem;}
+.empty-note{color:var(--muted);font-size:.92rem;padding:.8rem 0;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#faf9ff;}
+.faq-q .ind{color:var(--brand);font-size:1.1rem;transition:.25s;}
+.faq-item.open .faq-q .ind{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-item.open .faq-a{max-height:420px;}
+.faq-a p{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem;margin:0;}
+
+/* 评论 / 投稿区 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start;}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow-sm);}
+.panel h3{margin-bottom:.8rem;}
+.panel input,.panel textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.93rem;font-family:inherit;background:#fff;color:var(--ink);margin-bottom:.7rem;
+}
+.panel input:focus,.panel textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.panel textarea{min-height:96px;resize:vertical;}
+.form-msg{font-size:.86rem;color:var(--teal);min-height:1.2em;margin-top:.4rem;}
+
+/* 页脚 */
+footer.site{background:var(--ink);color:#c9cee2;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+footer.site a{color:#c9cee2;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;line-height:2;}
+.foot-bottom{border-top:1px solid #2c3350;margin-top:1.8rem;padding-top:1rem;font-size:.83rem;display:flex;flex-wrap:wrap;gap:.5rem 1rem;justify-content:space-between;color:#8f97b8;}
+
+/* 浮动按钮与 Toast */
+.fab{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;display:flex;flex-direction:column;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:1rem;cursor:pointer;box-shadow:var(--shadow-sm);
+  display:grid;place-items:center;transition:.2s;
+}
+.fab button:hover{background:var(--brand-soft);transform:translateY(-2px);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;padding:.6rem 4vw 1rem;}
+  nav.main a{padding:.7rem .6rem;}
+  .head-row{flex-wrap:wrap;}
+  .search-box{order:3;width:100%;}
+  .search-box input{width:100%;}
+  .g3,.g2{grid-template-columns:1fr;}
+  .banner{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .card:hover,.entry:hover{transform:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"催眠修仙界",
+  "url":"https://www.cuimianxiuxianjie.example/",
+  "description":"催眠修仙界官方站，聚焦宗主总攻叙事的修仙世界观设定与修炼体系解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"催眠修仙界",
+    "logo":"https://www.cuimianxiuxianjie.example/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>催眠修仙界</strong> · 世界观设定与解读者</span>
+    <span>本页更新：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap head-row">
+    <a class="logo" href="#top" aria-label="催眠修仙界 首页">
+      <span class="logo-mark" aria-hidden="true">催</span>
+      <span>催眠修仙界</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#temple">宗门阶梯</a></li>
+        <li><a href="#cultivation">修炼体系</a></li>
+        <li><a href="#chronicle">志录</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#join">参与</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-box">
+      <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索志录</label>
+      <input id="siteSearch" type="search" placeholder="搜索志录关键词…" aria-label="搜索志录关键词">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">世界观 · 设定解析 · 阅读志录</span>
+        <h1>走进<em>催眠修仙界</em>：以总攻叙事驱动的宗门秩序</h1>
+        <p class="hero-lead">在这里，一切修炼都始于「念」。修行者以神识为刃、以心念为阶，在九重寝殿之下层层叩关。而推动整个催眠修仙界运转的，是一条清晰的总攻叙事——谁掌握开篇的节奏，谁就握住了宗门的呼吸。本页以设定视角，拆解这个世界的地理、阶梯与修炼层级。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#world">查看世界观</a>
+          <a class="btn btn-ghost" href="#chronicle">翻阅志录</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>九重</b><span>寝殿层级</span></div>
+          <div class="stat"><b>十二阶</b><span>宗门阶梯</span></div>
+          <div class="stat"><b>三脉</b><span>修炼源流</span></div>
+          <div class="stat"><b>一百零八</b><span>公开志录</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519074069444-1ba4fff66d16?auto=format&fit=crop&w=900&q=70" alt="清晨薄雾中的山谷石阶，象征催眠修仙界的宗门阶梯与修行之路" loading="eager">
+        <figcaption class="hero-caption">山谷石阶之上的首位叩关者，是催眠修仙界每年最受关注的仪程。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 世界观 -->
+  <section id="world">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Worldview</div>
+        <h2>催眠修仙界的三条基本规则</h2>
+        <p>区别于传统修仙设定，催眠修仙界的秩序并非由天材地宝主导，而是由「心念的先后」决定。理解这三条规则，才能理解总攻叙事为何成为整个世界的骨架。</p>
+      </div>
+
+      <div class="banner">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=70" alt="云雾缭绕的高山轮廓，对应催眠修仙界中神识可及的边界"><div class="banner-text">
+          <h3>神识疆域：看得见的山，看不见的界</h3>
+          <p>催眠修仙界的地理以「神识可及范围」划分。修行者结丹之后，脚下山川便自动出现一层淡紫色的界膜，界膜之内，是此人可以调动的全部天地灵气。界膜与界膜重叠之处，往往成为门派争夺的中心。在总攻叙事里，主角第一步从不是夺宝，而是把界膜铺到别人尚未企及的山脊线上。</p>
+        </div>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">规则一</span>
+          <h3>念先于法</h3>
+          <p>任何法术的成形，都要求施术者先完成一次完整的心念构建。构建越清晰，术法越稳定。因此催眠修仙界的强者比拼的从来不是招式的多少，而是念的厚度。总攻叙事的起点，正是把「念」的构建权掌握在自己手里。</p>
+        </article>
+        <article class="card">
+          <span class="tag">规则二</span>
+          <h3>阶不越级</h3>
+          <p>宗门阶梯共十二阶，每一阶都设有独立的试炼场地与守阶人。规则明确：不得越级挑战。这一限制使得催眠修仙界的竞争呈现慢热而密集的推进节奏，也让总攻的推进过程充满可读可感的力量堆叠。</p>
+        </article>
+        <article class="card">
+          <span class="tag">规则三</span>
+          <h3>殿必有主</h3>
+          <p>九重寝殿自上而下，每重只容一人久居。殿主离开时，殿内灵气会在七日之内散尽。空殿，是催眠修仙界最危险也最诱人的状态——它意味着权力真空，也意味着新一次总攻机会的出现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宗门阶梯 -->
+  <section id="temple">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Temple Ladder</div>
+        <h2>九重寝殿与十二阶阶梯</h2>
+        <p>寝殿是居所，阶梯是进度。二者合起来，构成催眠修仙界最直观的秩序图景。以下四段，是外界读者最常查询的部分。</p>
+      </div>
+
+      <div class="grid g2">
+        <article class="card">
+          <span class="tag">上层</span>
+          <h3>第一至第三重：听雨、照雪、无名</h3>
+          <p>三重寝殿位于山巅之上，殿门常年半开。第一重听雨殿以水汽温养神识，第二重照雪殿以寒意为淬炼心念的标准介质，第三重无名殿则没有匾额——入住者须自行题名，名字一旦写下，便与界膜绑定。总攻叙事中，无名殿的匾额常被视为世界的第一块试金石。</p>
+        </article>
+        <article class="card">
+          <span class="tag">中层</span>
+          <h3>第四至第六重：问剑、承露、长明</h3>
+          <p>中层三殿是催眠修仙界的中枢。问剑殿掌外务，承露殿掌灵植，长明殿掌典籍。中层的殿主不参与总攻，却是总攻是否成立的关键见证者。承露殿每年一度开放的露台评议会，是外界了解宗门动向最稳定的窗口。</p>
+        </article>
+        <article class="card">
+          <span class="tag">下层</span>
+          <h3>第七至第九重：伏流、静语、落尘</h3>
+          <p>下层三殿贴近山脚，灵气稀薄但人气最盛。伏流殿收纳初入门的修行者，静语殿负责心念辅导，落尘殿则是公开课堂。催眠修仙界对外呈现的亲和面貌，几乎全部来自落尘殿。总攻叙事若想落地为可感知的世界，必须从落尘殿开始。</p>
+        </article>
+        <article class="card">
+          <span class="tag">阶梯</span>
+          <h3>十二阶：从叩关到守阶</h3>
+          <p>十二阶每阶设守阶人一人，挑战者须在限定时间内完成三场心念对局。失败不罚，但需在一个月内不得再挑战同一阶。这一机制让催眠修仙界的晋升路径具备明确的节奏感，也让「总攻」成为一个可以按阶拆解、逐层推进的叙事动作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 修炼体系 -->
+  <section id="cultivation">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Cultivation</div>
+        <h2>三脉修炼与心念进度</h2>
+        <p>催眠修仙界承认三条修炼源流，互不隶属，却共用同一套心念进度刻度。了解三脉差异，有助于判断一位修行者究竟站在何处。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">脉一</span>
+          <h3>静语脉</h3>
+          <p>以呼吸与默念为主要手段，讲究「慢而不退」。静语脉修行者心念稳定，界膜厚实，适合长期驻守宗门要地。在总攻叙事中，他们通常扮演稳固后方、承接推进余韵的角色。</p>
+        </article>
+        <article class="card">
+          <span class="tag">脉二</span>
+          <h3>长明脉</h3>
+          <p>以典籍与推演为核心，擅长在极短时间内完成复杂的心念建构。长明脉是催眠修仙界的信息中枢，几乎所有的阶梯记录都出自其手。总攻的路线图，往往先在长明脉的案头落笔。</p>
+        </article>
+        <article class="card">
+          <span class="tag">脉三</span>
+          <h3>伏流脉</h3>
+          <p>以身体的极致感知替代繁复推演，越级挑战的传闻多出自此脉。伏流脉修行者数量最少，但每代必有一人进入九重寝殿。总攻中最具张力的一次次突破，常由伏流脉完成。</p>
+        </article>
+      </div>
+
+      <div class="banner" style="margin-top:1.8rem">
+        <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1000&q=70" alt="林间光束照入静谧树林，寓意催眠修仙界静语脉的心念修养场所">
+        <div class="banner-text">
+          <h3>心念进度：从一成到圆满</h3>
+          <p>催眠修仙界把心念进度划分为十成。一成是入门，五成可守一阶，八成方可尝试越级，十成圆满者被誉为「定界之人」。进度并非线性，修行者常在一次深度静坐后跃升两层，也常因心绪不宁回落一成。宗门记录中，最被看重的不是最高进度，而是进度的稳定性——这正是总攻叙事里最容易被忽略、却决定成败的细节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 志录列表 + 筛选 -->
+  <section id="chronicle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Chronicle</div>
+        <h2>催眠修仙界志录：可筛选的公开记录</h2>
+        <p>以下志录按主题分类，支持关键词筛选与点赞、收藏操作。点击标签即可过滤，输入搜索词也会同步过滤列表。</p>
+      </div>
+
+      <div class="filters" id="filterBar" role="group" aria-label="志录分类筛选">
+        <button class="pill active" data-filter="all">全部</button>
+        <button class="pill" data-filter="宗门">宗门</button>
+        <button class="pill" data-filter="修炼">修炼</button>
+        <button class="pill" data-filter="寝殿">寝殿</button>
+        <button class="pill" data-filter="阶梯">阶梯</button>
+        <button class="pill" data-filter="叙事">叙事</button>
+      </div>
+
+      <div class="entry-list" id="entryList">
+
+        <article class="entry" data-tags="宗门 叙事" data-text="听雨殿 无名匾额 总攻 催眠修仙界 开篇">
+          <div class="entry-head">
+            <h3>听雨殿前的第一次叩关</h3>
+            <span class="meta">宗门 · 2026 年 11 月 28 日</span>
+          </div>
+          <p>今年入冬，听雨殿前的石阶首次出现三面同时叩关的场面。按催眠修仙界旧例，同一时段只允许一人登阶。三位修行者不约而同选择静语脉的慢式推进，最终以心念稳定度分出名次。这场叩关之所以被反复引用，是因为它把「总攻」从个人动作变成了群体节奏的演示。</p>
+          <div class="actions">
+            <button class="pill like-btn" data-count="126">♡ 点赞 <span class="n">126</span></button>
+            <button class="pill save-btn">☆ 收藏</button>
+            <button class="pill copy-btn" data-url="#chronicle">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="修炼" data-text="静语脉 心念进度 十成 定界之人 催眠修仙界">
+          <div class="entry-head">
+            <h3>静语脉的心念进度为何总在第八成停滞</h3>
+            <span class="meta">修炼 · 2026 年 11 月 21 日</span>
+          </div>
+          <p>长明脉的统计显示，静语脉修行者在第八成心念进度上的平均停留时间接近十一个月，是所有源流中最长的。原因并非资质，而是静语脉强调「慢而不退」，一旦进入第八成便会主动压缩呼吸频率，从而延长了沉淀周期。催眠修仙界对这一现象并不纠正，反而将其视为宗门稳定的基础。</p>
+          <div class="actions">
+            <button class="pill like-btn" data-count="94">♡ 点赞 <span class="n">94</span></button>
+            <button class="pill save-btn">☆ 收藏</button>
+            <button class="pill copy-btn" data-url="#chronicle">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="寝殿" data-text="无名殿 匾额 界膜 绑定 寝殿 催眠修仙界">
+          <div class="entry-head">
+            <h3>无名殿匾额题写仪程详解</h3>
+            <span class="meta">寝殿 · 2026 年 11 月 14 日</span>
+          </div>
+          <p>入住第三重无名殿者，须在入殿当夜于空白匾额上写下自己的名。题写完成后，匾额与界膜自动绑定，此后无法更改。仪程常被误读为形式，实际上它决定了这位殿主未来在催眠修仙界所有记录的署名方式。总攻叙事的称呼体系，正由这些匾额串联而成。</p>
+          <div class="actions">
+            <button class="pill like-btn" data-count="153">♡ 点赞 <span class="n">153</span></button>
+            <button class="pill save-btn">☆ 收藏</button>
+            <button class="pill copy-btn" data-url="#chronicle">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="阶梯 叙事" data-text="守阶人 心念对局 十二阶 越级 总攻 催眠修仙界">
+          <div class="entry-head">
+            <h3>守阶人的三重身份：见证、约束与记录</h3>
+            <span class="meta">阶梯 · 2026 年 11 月 7 日</span>
+          </div>
+          <p>十二阶守阶人并非单纯的对手，他们同时承担见证与记录职责。每一场心念对局结束后，守阶人须在一炷香内完成记录，内容不得删改。这套制度让催眠修仙界的阶梯进度有据可查，也让总攻的过程具备可追溯的叙事骨架，而非仅凭传闻流传。</p>
+          <div class="actions">
+            <button class="pill like-btn" data-count="87">♡ 点赞 <span class="n">87</span></button>
+            <button class="pill save-btn">☆ 收藏</button>
+            <button class="pill copy-btn" data-url="#chronicle">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="修炼 寝殿" data-text="伏流脉 越级 挑战 凝露 露台评议会 催眠修仙界">
+          <div class="entry-head">
+            <h3>伏流脉修行者的越级挑战笔记</h3>
+            <span class="meta">修炼 · 2026 年 10 月 30 日</span>
+          </div>
+          <p>一位伏流脉修行者在静语殿外留下简短笔记：越级的关键不在速度，而在「提前三步完成心念构建」。这条笔记被长明脉抄录后，成为本季度被引用最多的记录之一。催眠修仙界的独特之处在于，这样的经验往往以极简方式流传，却在总攻叙事里产生最直接的推动力。</p>
+          <div class="actions">
+            <button class="pill like-btn" data-count="112">♡ 点赞 <span class="n">112</span></button>
+            <button class="pill save-btn">☆ 收藏</button>
+            <button class="pill copy-btn" data-url="#chronicle">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="宗门 寝殿" data-text="承露殿 露台 评议会 灵植 催眠修仙界">
+          <div class="entry-head">
+            <h3>承露殿露台评议会的观察窗口</h3>
+            <span class="meta">宗门 · 2026 年 10 月 18 日</span>
+          </div>
+          <p>承露殿每年开放一次的露台评议会，是外界了解催眠修仙界宗门动向最稳定的窗口。会上不表决、不决议，只陈述本年度各阶进度异常与灵植生长异动。正因为「只说不判」，它成为总攻叙事中难得的低干扰观察点。</p>
+          <div class="actions">
+            <button class="pill like-btn" data-count="76">♡ 点赞 <span class="n">76</span></button>
+            <button class="pill save-btn">☆ 收藏</button>
+            <button class="pill copy-btn" data-url="#chronicle">⧉ 复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的志录，请尝试更换关键词或切换分类。</p>
+
+      <div class="hero-actions" style="margin-top:1.4rem">
+        <button class="btn btn-ghost" id="loadMore">查看更多志录</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度解读 -->
+  <section id="reading">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Deep Reading</div>
+        <h2>为什么总攻叙事适合催眠修仙界</h2>
+        <p>一个世界观的叙事方式，本质上是对其规则的呼应。催眠修仙界的规则偏慢、偏稳、偏序列，这恰好让总攻叙事成为最自然的讲述方式。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>节奏与阶梯同构</h3>
+          <p>十二阶阶梯提供了天然的节奏骨架。总攻叙事不需要人为制造波折，只要沿着阶梯向上推进，读者就能自然感受到力量累积的曲线。这种「结构即节奏」的设计，是催眠修仙界区别于其他修仙设定最明显的地方。</p>
+        </article>
+        <article class="card">
+          <h3>权力与心念同源</h3>
+          <p>在催眠修仙界，权力不来自位阶本身，而来自对心念进度的掌控。谁能在别人之前完成心念构建，谁就掌握了对话的主导权。这让总攻叙事拥有了内在合理性——它不是强加的意志，而是规则推导出的必然。</p>
+        </article>
+        <article class="card">
+          <h3>群像与见证并存</h3>
+          <p>守阶人、殿主、评议者构成了一层层见证者。催眠修仙界的世界感并不靠宏大的战斗场面建立，而靠这些记录与见证积累。总攻叙事的说服力，正来自每一层都可以被复查的进度。</p>
+        </article>
+        <article class="card">
+          <h3>留白与可延展性</h3>
+          <p>第三重无名殿无匾额、第十二阶守阶人无姓名，这些留白让催眠修仙界始终保有继续书写的位置。对外呈现的设定越是克制，可延展的空间就越大，这也是本页持续更新志录的原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于催眠修仙界的常见问答</h2>
+        <p>点击问题展开答案，内容围绕世界观规则、阶梯与阅读方式展开。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">催眠修仙界与一般修仙设定最大的区别是什么？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>核心区别在于秩序的来源。一般修仙设定多以资源、天赋和门派背书决定强弱，而催眠修仙界的秩序来自心念构建的先后顺序。资源依旧重要，但它必须服从心念进度这一统一刻度，因此整个世界的竞争呈现出更慢、更序列化的节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">总攻叙事是否会限制其他角色的展开？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不会。催眠修仙界的总攻叙事更像一条贯穿的推进线，而非单一角色的独白。守阶人、评议者、各脉修行者都在这条线上拥有各自的节点，他们的记录构成总攻叙事得以成立的证据层。世界越可信，这条推进线就越有质感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">十二阶与九重寝殿是什么关系？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>十二阶是进度的衡量方式，九重寝殿是居住与权力的空间。两者并非一一对应：完成前四阶者可申请下层寝殿，完成第八阶者方可进入上层三殿。这种错位设计，让催眠修仙界的晋升既有明确标准，也保留了申请与审核的空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站的志录内容如何更新？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>志录按季度整理一次，收录宗门规则修订、阶梯进度异动与修炼经验摘录。每条记录标注日期与主题标签，便于检索。读者可在正文下方进行点赞与收藏，也可通过投稿入口补充自己整理的经验条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与催眠修仙界的世界观共建？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>页面底部的参与区提供了投稿入口与留言反馈两条通道。投稿适合提交完整段落或设定补充，留言适合指出记录中的矛盾与遗漏。所有内容经整理后会进入下一季志录，并在条目中注明来源类型。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参与 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Join</div>
+        <h2>投稿与反馈</h2>
+        <p>你的一句话，可能就是催眠修仙界下一条志录的开头。投稿或留言均可，内容会在整理后进入志录。</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>提交一条志录线索</h3>
+          <form id="submitForm" autocomplete="off">
+            <label for="titleInput" style="position:absolute;left:-9999px;">标题</label>
+            <input id="titleInput" type="text" placeholder="线索标题，例如：第三阶守阶人更替记录" required>
+            <label for="contentInput" style="position:absolute;left:-9999px;">内容</label>
+            <textarea id="contentInput" placeholder="请简要描述你观察到的情况，包括时间、阶次与相关人物。" required></textarea>
+            <button class="btn btn-primary" type="submit">提交线索</button>
+            <p class="form-msg" id="submitMsg" role="status"></p>
+          </form>
+        </div>
+
+        <div class="panel">
+          <h3>留言与纠错</h3>
+          <form id="commentForm" autocomplete="off">
+            <label for="nickInput" style="position:absolute;left:-9999px;">昵称</label>
+            <input id="nickInput" type="text" placeholder="你的昵称" required>
+            <label for="msgInput" style="position:absolute;left:-9999px;">留言</label>
+            <textarea id="msgInput" placeholder="对某条志录有疑问，或想补充细节？" required></textarea>
+            <button class="btn btn-ghost" type="submit">发送留言</button>
+            <p class="form-msg" id="commentMsg" role="status"></p>
+          </form>
+          <p style="font-size:.86rem;color:var(--muted);margin-top:.6rem">留言仅用于志录修订参考，不对外展示个人联系信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>催眠修仙界</h4>
+        <p style="font-size:.9rem;line-height:1.9">以总攻叙事为核心的世界观设定站，整理宗门阶梯、修炼体系与公开志录，持续更新催眠修仙界的规则细节。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#world">世界观</a></li>
+          <li><a href="#temple">宗门阶梯</a></li>
+          <li><a href="#cultivation">修炼体系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>志录</h4>
+        <ul>
+          <li><a href="#chronicle">公开志录</a></li>
+          <li><a href="#reading">深度解读</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#join">投稿线索</a></li>
+          <li><a href="#join">留言纠错</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 催眠修仙界 · 世界观设定站</span>
+      <span>内容为设定性撰写，仅用于世界观展示与阅读交流</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab" aria-label="快捷操作">
+  <button type="button" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+  <button type="button" id="shareBtn" aria-label="分享本页" title="分享本页">⇪</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 锚点高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  function setActive(id){
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+    });
+  }
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){ setActive(a.getAttribute('href').slice(1)); });
+  });
+
+  /* 搜索与分类筛选 */
+  var entryList = document.getElementById('entryList');
+  var entries = Array.prototype.slice.call(entryList.querySelectorAll('.entry'));
+  var emptyNote = document.getElementById('emptyNote');
+  var filterBar = document.getElementById('filterBar');
+  var currentFilter = 'all';
+  var searchInput = document.getElementById('siteSearch');
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(el){
+      var tags = el.getAttribute('data-tags') || '';
+      var text = (el.getAttribute('data-text') || '') + el.textContent;
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchText = !q || text.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchText;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-filter]');
+    if(!btn) return;
+    Array.prototype.forEach.call(filterBar.querySelectorAll('button'), function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    currentFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    applyFilter();
+    var q = (searchInput.value || '').trim();
+    if(q){
+      var found = entries.filter(function(el){ return el.style.display !== 'none'; }).length;
+      showToast(found ? '找到 ' + found + ' 条相关志录' : '未找到匹配的志录');
+    } else {
+      showToast('已显示全部志录');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  entryList.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var n = likeBtn.querySelector('.n');
+      var count = parseInt(likeBtn.getAttribute('data-count'), 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        count = count - 1;
+        likeBtn.setAttribute('data-count', count);
+        n.textContent = count;
+        likeBtn.innerHTML = '♡ 点赞 <span class="n">' + count + '</span>';
+        showToast('已取消点赞');
+      } else {
+        likeBtn.classList.add('liked');
+        count = count + 1;
+        likeBtn.setAttribute('data-count', count);
+        likeBtn.innerHTML = '♥ 已赞 <span class="n">' + count + '</span>';
+        showToast('感谢点赞，热度已更新为 ' + count);
+      }
+      return;
+    }
+
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var on = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已从收藏夹移除');
+      return;
+    }
+
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var url = location.href.split('#')[0] + copyBtn.getAttribute('data-url');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(err){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 表单提交反馈 */
+  var submitForm = document.getElementById('submitForm');
+  var submitMsg = document.getElementById('submitMsg');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    submitMsg.textContent = '线索已提交，我们会在整理后归入下一季志录。';
+    submitForm.reset();
+    showToast('投稿成功');
+  });
+
+  var commentForm = document.getElementById('commentForm');
+  var commentMsg = document.getElementById('commentMsg');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    commentMsg.textContent = '留言已收到，感谢你对催眠修仙界设定的补充。';
+    commentForm.reset();
+    showToast('留言已发送');
+  });
+
+  /* 回到顶部与分享 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，欢迎分享给同好');
+      }, function(){ showToast('请复制地址栏链接进行分享'); });
+    } else {
+      showToast('请复制地址栏链接进行分享');
+    }
+  });
+
+  /* 查看更多：追加两条志录 */
+  var loadMoreBtn = document.getElementById('loadMore');
+  var moreData = [
+    {
+      tags: '叙事 宗门',
+      text: '总攻 开篇 节奏 落尘殿 公开课堂 催眠修仙界',
+      title: '落尘殿公开课的第一次满座',
+      meta: '叙事 · 2026 年 10 月 5 日',
+      body: '落尘殿的公开课通常只有二十余人。今年秋分那一课，因主讲内容涉及总攻节奏的拆解，首次出现满座。课后提问集中在「如何判断一次推进的起点」，讲师给出的答案很朴素：看谁先完成心念构建。催眠修仙界把这件事讲得如此直白，反而让它的叙事显得格外可靠。'
+    },
+    {
+      tags: '阶梯 修炼',
+      text: '第九阶 守阶人 静语脉 心念对局 记录 催眠修仙界',
+      title: '第九阶守阶人任期交接记录',
+      meta: '阶梯 · 2026 年 9 月 22 日',
+      body: '第九阶守阶人完成交接，前任回归静语脉继续修行，新任来自长明脉。交接当日，两人共同完成一次示范性心念对局，全程未分胜负。这种「不决胜负」的交接方式，在催眠修仙界被视为阶梯秩序趋于稳定的信号。'
+    }
+  ];
+  var moreIndex = 0;
+  loadMoreBtn.addEventListener('click', function(){
+    if(moreIndex >= moreData.length){
+      showToast('已加载全部公开志录');
+      return;
+    }
+    var d = moreData[moreIndex++];
+    var art = document.createElement('article');
+    art.className = 'entry';
+    art.setAttribute('data-tags', d.tags);
+    art.setAttribute('data-text', d.text);
+    art.innerHTML =
+      '<div class="entry-head"><h3>' + d.title + '</h3><span class="meta">' + d.meta + '</span></div>' +
+      '<p>' + d.body + '</p>' +
+      '<div class="actions">' +
+      '<button class="pill like-btn" data-count="0">♡ 点赞 <span class="n">0</span></button>' +
+      '<button class="pill save-btn">☆ 收藏</button>' +
+      '<button class="pill copy-btn" data-url="#chronicle">⧉ 复制链接</button>' +
+      '</div>';
+    entryList.appendChild(art);
+    entries.push(art);
+    applyFilter();
+    if(moreIndex >= moreData.length){
+      loadMoreBtn.textContent = '已加载全部志录';
+    }
+    showToast('已追加一条志录');
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
